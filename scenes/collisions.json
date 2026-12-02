@@ -1,0 +1,116 @@
+{
+  "name": "Collisions",
+  "gravity": 0,
+  "objects": [
+    {
+      "type": "wall",
+      "name": "Upper rail",
+      "pos": [
+        0.5,
+        0.08
+      ],
+      "size": [
+        0.92,
+        0.025
+      ],
+      "color": [
+        62,
+        88,
+        122
+      ],
+      "friction": 0.7,
+      "elasticity": 0.35
+    },
+    {
+      "type": "wall",
+      "name": "Lower rail",
+      "pos": [
+        0.5,
+        0.92
+      ],
+      "size": [
+        0.92,
+        0.025
+      ],
+      "color": [
+        62,
+        88,
+        122
+      ],
+      "friction": 0.7,
+      "elasticity": 0.35
+    },
+    {
+      "type": "circle",
+      "name": "Incoming sphere",
+      "pos": [
+        0.27,
+        0.5
+      ],
+      "size": [
+        0.085,
+        0.085
+      ],
+      "mass": 2.0,
+      "color": [
+        80,
+        190,
+        255
+      ],
+      "friction": 0.25,
+      "elasticity": 0.82,
+      "velocity": [
+        310,
+        0
+      ]
+    },
+    {
+      "type": "rectangle",
+      "name": "Target block",
+      "pos": [
+        0.69,
+        0.5
+      ],
+      "size": [
+        0.105,
+        0.12
+      ],
+      "mass": 5.0,
+      "color": [
+        255,
+        174,
+        91
+      ],
+      "friction": 0.3,
+      "elasticity": 0.72,
+      "velocity": [
+        -40,
+        0
+      ]
+    },
+    {
+      "type": "circle",
+      "name": "Second sphere",
+      "pos": [
+        0.52,
+        0.28
+      ],
+      "size": [
+        0.052,
+        0.052
+      ],
+      "mass": 1.2,
+      "color": [
+        187,
+        157,
+        255
+      ],
+      "friction": 0.3,
+      "elasticity": 0.8,
+      "velocity": [
+        0,
+        125
+      ]
+    }
+  ]
+}
