@@ -1,0 +1,92 @@
+{
+  "name": "Momentum",
+  "gravity": 0,
+  "objects": [
+    {
+      "type": "wall",
+      "name": "Left stop",
+      "pos": [
+        0.035,
+        0.5
+      ],
+      "size": [
+        0.035,
+        0.86
+      ],
+      "color": [
+        49,
+        70,
+        99
+      ],
+      "friction": 0.4,
+      "elasticity": 0.5
+    },
+    {
+      "type": "wall",
+      "name": "Right stop",
+      "pos": [
+        0.965,
+        0.5
+      ],
+      "size": [
+        0.035,
+        0.86
+      ],
+      "color": [
+        49,
+        70,
+        99
+      ],
+      "friction": 0.4,
+      "elasticity": 0.5
+    },
+    {
+      "type": "circle",
+      "name": "Light / fast",
+      "pos": [
+        0.31,
+        0.5
+      ],
+      "size": [
+        0.075,
+        0.075
+      ],
+      "mass": 2.0,
+      "color": [
+        80,
+        190,
+        255
+      ],
+      "friction": 0.15,
+      "elasticity": 0.9,
+      "velocity": [
+        250,
+        0
+      ]
+    },
+    {
+      "type": "rectangle",
+      "name": "Heavy / slow",
+      "pos": [
+        0.69,
+        0.5
+      ],
+      "size": [
+        0.105,
+        0.12
+      ],
+      "mass": 8.0,
+      "color": [
+        255,
+        174,
+        91
+      ],
+      "friction": 0.15,
+      "elasticity": 0.9,
+      "velocity": [
+        -62.5,
+        0
+      ]
+    }
+  ]
+}
