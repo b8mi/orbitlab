@@ -1,0 +1,145 @@
+{
+  "name": "Gravity",
+  "gravity": 980,
+  "objects": [
+    {
+      "type": "wall",
+      "name": "Ground",
+      "pos": [
+        0.5,
+        0.965
+      ],
+      "size": [
+        1.0,
+        0.035
+      ],
+      "color": [
+        77,
+        103,
+        139
+      ],
+      "friction": 0.88,
+      "elasticity": 0.12
+    },
+    {
+      "type": "wall",
+      "name": "Left boundary",
+      "pos": [
+        0.012,
+        0.5
+      ],
+      "size": [
+        0.024,
+        1.0
+      ],
+      "color": [
+        49,
+        70,
+        99
+      ],
+      "friction": 0.8,
+      "elasticity": 0.1
+    },
+    {
+      "type": "wall",
+      "name": "Right boundary",
+      "pos": [
+        0.988,
+        0.5
+      ],
+      "size": [
+        0.024,
+        1.0
+      ],
+      "color": [
+        49,
+        70,
+        99
+      ],
+      "friction": 0.8,
+      "elasticity": 0.1
+    },
+    {
+      "type": "circle",
+      "name": "Blue sphere",
+      "pos": [
+        0.29,
+        0.18
+      ],
+      "size": [
+        0.075,
+        0.075
+      ],
+      "mass": 2.5,
+      "color": [
+        80,
+        190,
+        255
+      ],
+      "friction": 0.5,
+      "elasticity": 0.35
+    },
+    {
+      "type": "circle",
+      "name": "Amber sphere",
+      "pos": [
+        0.48,
+        0.12
+      ],
+      "size": [
+        0.055,
+        0.055
+      ],
+      "mass": 1.5,
+      "color": [
+        255,
+        174,
+        91
+      ],
+      "friction": 0.45,
+      "elasticity": 0.42
+    },
+    {
+      "type": "rectangle",
+      "name": "Falling block",
+      "pos": [
+        0.68,
+        0.2
+      ],
+      "size": [
+        0.085,
+        0.075
+      ],
+      "mass": 4.0,
+      "color": [
+        133,
+        224,
+        174
+      ],
+      "friction": 0.62,
+      "elasticity": 0.18,
+      "angle": 0.12
+    },
+    {
+      "type": "rectangle",
+      "name": "Small block",
+      "pos": [
+        0.82,
+        0.11
+      ],
+      "size": [
+        0.055,
+        0.055
+      ],
+      "mass": 2.0,
+      "color": [
+        187,
+        157,
+        255
+      ],
+      "friction": 0.5,
+      "elasticity": 0.25,
+      "angle": -0.1
+    }
+  ]
+}
