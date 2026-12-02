@@ -1,0 +1,124 @@
+{
+  "name": "Bouncing",
+  "gravity": 1120,
+  "objects": [
+    {
+      "type": "wall",
+      "name": "Bounce floor",
+      "pos": [
+        0.5,
+        0.955
+      ],
+      "size": [
+        0.94,
+        0.04
+      ],
+      "color": [
+        77,
+        103,
+        139
+      ],
+      "friction": 0.28,
+      "elasticity": 0.88
+    },
+    {
+      "type": "wall",
+      "name": "Left rail",
+      "pos": [
+        0.04,
+        0.5
+      ],
+      "size": [
+        0.035,
+        0.9
+      ],
+      "color": [
+        49,
+        70,
+        99
+      ],
+      "friction": 0.3,
+      "elasticity": 0.8
+    },
+    {
+      "type": "wall",
+      "name": "Right rail",
+      "pos": [
+        0.96,
+        0.5
+      ],
+      "size": [
+        0.035,
+        0.9
+      ],
+      "color": [
+        49,
+        70,
+        99
+      ],
+      "friction": 0.3,
+      "elasticity": 0.8
+    },
+    {
+      "type": "circle",
+      "name": "Super bouncer",
+      "pos": [
+        0.27,
+        0.2
+      ],
+      "size": [
+        0.09,
+        0.09
+      ],
+      "mass": 2.2,
+      "color": [
+        80,
+        190,
+        255
+      ],
+      "friction": 0.18,
+      "elasticity": 0.96
+    },
+    {
+      "type": "circle",
+      "name": "Soft bouncer",
+      "pos": [
+        0.5,
+        0.14
+      ],
+      "size": [
+        0.065,
+        0.065
+      ],
+      "mass": 1.6,
+      "color": [
+        255,
+        174,
+        91
+      ],
+      "friction": 0.3,
+      "elasticity": 0.62
+    },
+    {
+      "type": "rectangle",
+      "name": "Rubber block",
+      "pos": [
+        0.73,
+        0.18
+      ],
+      "size": [
+        0.095,
+        0.07
+      ],
+      "mass": 3.0,
+      "color": [
+        133,
+        224,
+        174
+      ],
+      "friction": 0.22,
+      "elasticity": 0.82,
+      "angle": 0.18
+    }
+  ]
+}
